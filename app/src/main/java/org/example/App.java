@@ -30,7 +30,7 @@ public class App {
         }
         while(option!=7){
             System.out.println("Choose option");
-            System.out.println("1. Sign up");
+            System.out.println("1. Sign up!");
             System.out.println("2. Login");
             System.out.println("3. Fetch Bookings");
             System.out.println("4. Search Trains");
